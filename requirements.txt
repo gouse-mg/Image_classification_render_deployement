@@ -1,4 +1,4 @@
-Python 3.10.19
+
 fastapi==0.110.0
 uvicorn==0.29.0
 torch==2.2.2
